@@ -1,0 +1,61 @@
+/* Container */
+#formContainer {
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  gap: 12px;
+}
+
+/* Labels */
+#formContainer label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Inputs & Textarea */
+#formContainer input,
+#formContainer textarea {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease-in-out;
+}
+
+/* Focus Effect */
+#formContainer input:focus,
+#formContainer textarea:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 4px rgba(74, 144, 226, 0.4);
+}
+
+/* Textarea specific */
+#formContainer textarea {
+  resize: vertical;
+  min-height: 80px;
+  max-height: 200px;
+}
+
+/* Submit Button */
+#formContainer input[type="submit"] {
+  background: #4a90e2;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+#formContainer input[type="submit"]:hover {
+  background: #357abd;
+}
+
+

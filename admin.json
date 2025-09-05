@@ -1,0 +1,52 @@
+{
+  "Admin": [
+    {
+      "id": "be97",
+      "name": "shubham",
+      "email": "",
+      "pass": "",
+      "contact": ""
+    },
+    {
+      "id": "97ed",
+      "name": "shubham",
+      "email": "abc@123",
+      "pass": "123",
+      "contact": "12345"
+    },
+    {
+      "id": "9ceb",
+      "name": "user1",
+      "email": "user1@123",
+      "pass": "user1",
+      "contact": "1234"
+    },
+    {
+      "id": "3cac",
+      "name": "shubham",
+      "email": "shubham@gmail.com",
+      "pass": "shubham",
+      "contact": "12345"
+    }
+  ],
+  "DB": [
+    {
+      "id": "c502",
+      "name": "hhbhjbhjb",
+      "desc": "",
+      "url": "jb",
+      "loc": "jbjhb",
+      "rating": "hjb",
+      "category": "hjb"
+    },
+    {
+      "id": "e367",
+      "name": "jbjbjb",
+      "desc": "bjbjbkj",
+      "url": "kbjkbjkb",
+      "loc": "jbjbk",
+      "rating": "kjbkj",
+      "category": "bkjb"
+    }
+  ]
+}

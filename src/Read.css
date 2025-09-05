@@ -1,0 +1,127 @@
+/* Container */
+#read-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Labels */
+#read-container label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  color: #777;
+  margin-top: 20px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Info fields */
+#read-container h2,
+#read-container h3,
+#read-container pre {
+  margin: 0;
+  padding: 10px 15px;
+  border-radius: 12px;
+  background: #f9fafc;
+  color: #333;
+  font-size: 16px;
+  line-height: 1.5;
+  border: 1px solid #ececec;
+}
+
+#read-container pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: inherit;
+}
+
+#read-container h2 {
+  font-size: 22px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #f3f6ff, #e8f0ff);
+  color: #1a1a1a;
+}
+
+#read-container h3 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+#read-container .rating {
+  color: #ffb400;
+  font-size: 18px;
+}
+
+/* Image preview */
+#read-container .image-preview {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#read-container img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+#read-container img:hover {
+  transform: scale(1.03);
+}
+
+/* Buttons */
+#read-container button {
+  margin-top: 25px;
+  margin-right: 15px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Edit button */
+#read-container button:first-of-type {
+  background: linear-gradient(135deg, #4f9cff, #0059ff);
+  color: #fff;
+}
+
+#read-container button:first-of-type:hover {
+  background: linear-gradient(135deg, #3c83e6, #0041c4);
+  transform: translateY(-2px);
+}
+
+/* Back button */
+#read-container button:last-of-type {
+  background: #f5f5f5;
+  color: #333;
+}
+
+#read-container button:last-of-type:hover {
+  background: #e0e0e0;
+  transform: translateY(-2px);
+}
